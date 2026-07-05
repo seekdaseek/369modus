@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>369modus — Independent AI Evaluations for Regulated Industries</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        header {
+            background: #1a1a2e;
+            color: white;
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 48px;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 16px;
+        }
+
+        .logo span {
+            color: #e94560;
+        }
+
+        .tagline {
+            font-size: 20px;
+            color: #a0a0a0;
+            max-width: 600px;
+            margin: 0 auto 32px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #e94560;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #c73e54;
+        }
+
+        .secondary-button {
+            display: inline-block;
+            background: transparent;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            border: 2px solid #e94560;
+            margin-left: 12px;
+            transition: all 0.3s;
+        }
+
+        .secondary-button:hover {
+            background: #e94560;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        .mission {
+            background: white;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 24px;
+            color: #1a1a2e;
+        }
+
+        p {
+            font-size: 18px;
+            color: #4a4a5a;
+            margin-bottom: 16px;
+        }
+
+        .principles {
+            background: #f8f9fa;
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .principle-card {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            border-left: 4px solid #e94560;
+        }
+
+        .principle-card h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+        }
+
+        .principle-card p {
+            font-size: 15px;
+            color: #6a6a7a;
+            margin: 0;
+        }
+
+        .methodology {
+            background: white;
+        }
+
+        .methodology ol {
+            margin-top: 24px;
+            padding-left: 24px;
+        }
+
+        .methodology li {
+            font-size: 18px;
+            color: #4a4a5a;
+            margin-bottom: 12px;
+            padding-left: 8px;
+        }
+
+        .latest {
+            background: #1a1a2e;
+            color: white;
+            text-align: center;
+        }
+
+        .latest h2 {
+            color: white;
+        }
+
+        .latest p {
+            color: #a0a0a0;
+        }
+
+        .post-card {
+            background: #252540;
+            padding: 32px;
+            border-radius: 12px;
+            margin-top: 24px;
+            text-align: left;
+        }
+
+        .post-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .post-card p {
+            color: #a0a0a0;
+            margin-bottom: 16px;
+        }
+
+        .post-card a {
+            color: #e94560;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .post-card a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #0f0f1a;
+            color: #6a6a7a;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer a {
+            color: #a0a0a0;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        footer a:hover {
+            color: #e94560;
+        }
+
+        @media (max-width: 600px) {
+            .logo {
+                font-size: 36px;
+            }
+
+            .cta-button, .secondary-button {
+                display: block;
+                margin: 8px auto;
+                width: 100%;
+                max-width: 300px;
+            }
+
+            h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">369<span>modus</span></div>
+            <p class="tagline">Independent evaluations of AI tools for regulated industries. No budget. No vendor relationships. No BS.</p>
+            <a href="https://369modus.substack.com" class="cta-button" target="_blank">Read The Dispatch</a>
+            <a href="https://linkedin.com" class="secondary-button" target="_blank">Follow on LinkedIn</a>
+        </div>
+    </header>
+
+    <section class="mission">
+        <div class="container">
+            <h2>The Problem</h2>
+            <p>Every AI vendor selling into healthcare, finance, and legal claims the same things: HIPAA-compliant, SOC 2 certified, built for regulated industries.</p>
+            <p>But when you try to evaluate them with a $0 budget and no corporate email, you hit a wall. Credit card gates. Demo-only access. Geographic restrictions. Sales teams that won't talk to you unless you have 500+ employees.</p>
+            <p><strong>369modus tests what vendors actually deliver — not what their marketing promises.</strong></p>
+        </div>
+    </section>
+
+    <section class="principles">
+        <div class="container">
+            <h2>How We Test</h2>
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <h3>$0 Budget</h3>
+                    <p>Only free tiers. If they don't offer one, we document the gate.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>Real Documents</h3>
+                    <p>Same HIPAA risk assessments, security questionnaires, and policy gaps across every vendor.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>Timed & Documented</h3>
+                    <p>Setup time, accuracy, failure modes, support response — all logged.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>Claims Verified</h3>
+                    <p>SOC 2, HIPAA, GDPR — we check if their certifications are real and current.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="methodology">
+        <div class="container">
+            <h2>Scoring (1–5)</h2>
+            <ol>
+                <li><strong>Accuracy</strong> — Did it catch real compliance gaps? Did it hallucinate fake ones?</li>
+                <li><strong>Reliability</strong> — Did it crash, timeout, or refuse valid documents?</li>
+                <li><strong>Security</strong> — Did they actually offer a BAA? Is their SOC 2 real?</li>
+                <li><strong>Value</strong> — Was the free tier output actually usable?</li>
+                <li><strong>Honesty</strong> — Did their marketing claims match reality?</li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="latest">
+        <div class="container">
+            <h2>Latest Evaluation</h2>
+            <p>Category: AI Document Analysis for Healthcare Compliance</p>
+            <div class="post-card">
+                <h3>5 for 5 Blocked: What Happened When We Tried to Evaluate AI Compliance Tools</h3>
+                <p>We attempted to sign up for five leading AI compliance tools with $0 and a Gmail address. None of them allowed independent evaluation. Here's what we found.</p>
+                <a href="https://369modus.substack.com" target="_blank">Read the full report →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>369modus — Independent AI Evaluations for Regulated Industries</p>
+            <p style="margin-top: 12px;">
+                <a href="https://369modus.substack.com" target="_blank">Substack</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="mailto:sergiu@369modus.xyz">Contact</a>
+            </p>
+            <p style="margin-top: 16px; font-size: 14px;">No vendor pays for placement. No sponsored content without disclosure. Errors corrected publicly.</p>
+        </div>
+    </footer>
+</body>
+</html>
